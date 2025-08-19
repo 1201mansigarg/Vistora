@@ -1,0 +1,22 @@
+.thank-you-container{
+    text-align: center;
+    padding: 80px 20px;
+    color:#4f46e5;
+}
+.thank-you-container h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.back-home-btn{
+    margin-top: 30px;
+    display: inline-block;
+    padding:12px 24px;
+    background-color: #4f46e5;
+    color:white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.back-home-btn:hover{
+    background-color: #4338ca;
+}

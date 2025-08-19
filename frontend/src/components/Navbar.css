@@ -1,0 +1,84 @@
+.navbar{
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding:10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar-logo .brand{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+.brand-logo{
+    width: 28px;
+    height: 28px;
+    display: inline-block;
+}
+.brand-text{
+    font-size:24px;
+    font-weight: bold;
+    color: #4f46e5;
+}
+.navbar-links{
+    display: flex;
+    gap:30px;
+    list-style: none;
+}
+.navbar-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.navbar-links a:hover{
+    color: #4f46e5;
+}
+.navbar-auth{
+    display: flex;
+    gap:20px;
+    /* list-style: none; */
+
+}
+.navbar-auth .btn{
+    padding: 6px 12px;
+    margin-left: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.btn-signup{
+    /* background-color: #3f80dc; */
+    color:#333;
+}
+.btn-signup:hover{
+    background-color: #4f46e5;
+}
+.btn-login{
+    /* background-color: #f3f4f6; */
+    color:#333;
+}
+.btn-login:hover{
+    background-color: #4338ca;
+}
+.welcome-msg{
+    font-weight: 500;
+    margin-right: 10px;
+    color:#444;
+}
+.btn-logout{
+    background-color: transparent;
+    color:#e74c3c;
+    border:1px solid #e74c3c;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+.btn-logout:hover{
+    background-color: #e74c3c;
+    color:white;
+}

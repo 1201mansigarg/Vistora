@@ -1,0 +1,232 @@
+.home-hero{
+    background: linear-gradient(to right, #4f46e5,#6d28d9);
+    color:white;
+    padding: 100px 20px;
+    text-align:center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-content h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.hero-content p{
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right:auto;
+}
+.hero-btn{
+    padding: 12px 30px;
+    background-color: white;
+    color:#4f46e5;
+    font-weight: 600;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.hero-btn:hover{
+    background-color: #e0e7ff;
+}
+
+/*Category Section*/
+.category-section{
+    padding: 60px 20px;
+    text-align:center;
+    background-color: #f9fafb;
+}
+.category-section h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+    color:#111827;
+}
+.category-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    max-width :900px;
+    margin: 0 auto;
+}
+.category-card{
+    background-color: white;
+    padding: 30px 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+    transition: transform 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    color:#111827;
+    font-weight: 600;
+}
+.category-card:hover{
+    transform: translateY(-5px);
+    background-color: #f3f4f6;
+}
+
+/*Featured Products*/
+.featured-section{
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+.featured-section h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+    color:#111827;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #f9fafb;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  height: 390x;
+  position: relative;
+  text-align: center;
+}
+
+.product-card img{
+    width:100%;
+    border-radius: 8px;
+}
+.product-card h3{
+    font-size: 16px;
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+.product-btn{
+    background-color: #4f46e5;
+    color: white;
+    border:none;
+    padding: 8px 16px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+.product-btn:hover{
+    background-color: #4338ca;
+}
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+.shop-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.add-btn {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #4338ca;
+}
+.qty-control{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.qty-btn{
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.qty-count{
+    font-size: 16px;
+    font-weight: bold;
+}
+.link-no-decoration {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Simple chatbot styles */
+.chatbot { position: fixed; right: 24px; bottom: 24px; z-index: 1000; }
+.chatbot-toggle { 
+  background: linear-gradient(135deg, #111827, #374151);
+  color:#fff; border:none; border-radius:999px; padding:14px 18px; cursor:pointer;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  display:flex; align-items:center; justify-content:center;
+  width: 54px; height: 54px;
+}
+.chatbot-toggle .icon { display:flex; width:22px; height:22px }
+.chatbot-toggle:hover { filter: brightness(1.08) }
+.chatbot-window {
+  width:360px; height:480px; background: #0b1220;
+  border-radius:16px; box-shadow:0 20px 40px rgba(0,0,0,0.35);
+  display:flex; flex-direction:column; overflow:hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.chatbot-header {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:12px 14px; background:rgba(255,255,255,0.06); color:#e5e7eb;
+  backdrop-filter: blur(6px);
+}
+.chatbot-header button { 
+  background:transparent; border:none; color:#e5e7eb; font-size:18px; cursor:pointer;
+}
+.chatbot-messages { 
+  flex:1; padding:14px; overflow:auto;
+  background: radial-gradient(1200px 600px at 80% -20%, rgba(99,102,241,0.18) 0%, transparent 60%),
+              radial-gradient(1200px 800px at -20% 120%, rgba(236,72,153,0.15) 0%, transparent 60%),
+              #0b1220;
+}
+.chatbot-suggestions { 
+  display:flex; flex-wrap:wrap; gap:8px; padding:10px 12px; border-top:1px solid rgba(255,255,255,0.08); 
+  background:rgba(255,255,255,0.02);
+}
+.chip { 
+  border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.04); color:#e5e7eb; 
+  border-radius:999px; padding:6px 10px; cursor:pointer; font-size:12px; transition: all .2s ease;
+}
+.chip:hover { background:rgba(255,255,255,0.10) }
+.chatbot-input { display:flex; gap:8px; padding:12px; border-top:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.02) }
+.chatbot-input input { 
+  flex:1; padding:10px 12px; border:1px solid rgba(255,255,255,0.10); border-radius:10px; 
+  background: rgba(255,255,255,0.06); color:#e5e7eb; outline:none;
+}
+.chatbot-input input::placeholder { color: rgba(229,231,235,0.6) }
+.chatbot-input button { 
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color:#fff; border:none; border-radius:10px; padding:10px 14px; cursor:pointer; 
+  box-shadow: 0 8px 18px rgba(99,102,241,0.35);
+}
+.msg { 
+  max-width: 80%; padding:10px 12px; border-radius:14px; margin: 6px 0; line-height: 1.35;
+  font-size: 14px;
+}
+.msg.bot { background:rgba(255,255,255,0.08); color:#e5e7eb; align-self:flex-start }
+.msg.user { background:#2563eb; color:#fff; align-self:flex-end; margin-left:auto }
